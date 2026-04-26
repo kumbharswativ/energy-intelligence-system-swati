@@ -1,7 +1,10 @@
 import pandas as pd
 import requests
+import os
+
 
 API_KEY = os.getenv("EIA_API_KEY")
+
 
 def load_data():
     url = (

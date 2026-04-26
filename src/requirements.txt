@@ -5,3 +5,5 @@ plotly
 scikit-learn
 requests
 openai
+folium
+streamlit-folium
